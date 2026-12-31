@@ -42,7 +42,7 @@ Alle Abbildungen zeigen Demodaten aus Version 1.1.2.
 
 Für Windows 10 oder 11 (64 Bit) ist Version 1.1.2.0 im Microsoft Store verfügbar. Installiere und aktualisiere sie dort. Alternativ kannst du die EXE-Ausgabe direkt von GitHub herunterladen.
 
-[Windows-Installer 1.1.2](https://github.com//releases/download/v1.1.2/Ersatzteillager-Setup-1.1.2.exe) · [SHA-256](https://github.com//releases/download/v1.1.2/Ersatzteillager-Setup-1.1.2.exe.sha256) · [Versionshinweise](https://github.com//releases/tag/v1.1.2)
+[Windows-Installer 1.1.2](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/Ersatzteillager-Setup-1.1.2.exe) · [SHA-256](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/Ersatzteillager-Setup-1.1.2.exe.sha256) · [Versionshinweise](https://github.com/geisttechworks/ersatzteillager-releases/releases/tag/v1.1.2)
 
 Vergleiche vor dem Start den mit PowerShell Get-FileHash ermittelten SHA-256-Wert mit der Prüfsumme. Starte das Setup nur bei Übereinstimmung und folge der Ersteinrichtung.
 
@@ -50,6 +50,6 @@ Erstelle vor einem Update eine Vollsicherung einschließlich Anhängen. Installi
 
 ## Lizenz
 
-Die App steht unter der [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/). Kommerzielle Nutzung erfordert eine vorherige schriftliche Genehmigung. Für Drittanbieterkomponenten gelten die jeweiligen Lizenzen in der Installation.
+Die App steht unter der [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). Kommerzielle Nutzung erfordert eine vorherige schriftliche Genehmigung. Für Drittanbieterkomponenten gelten die jeweiligen Lizenzen in der Installation.
 
-[App-Lizenz](https://github.com//releases/download/v1.1.2/LICENSE.md) · [Drittanbieter](https://github.com//releases/download/v1.1.2/THIRD-PARTY-LICENSES.md) · [PocketBase](https://github.com//releases/download/v1.1.2/PocketBase-LICENSE.txt) · [Caddy](https://github.com//releases/download/v1.1.2/Caddy-LICENSE.txt)
+[App-Lizenz](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/LICENSE.md) · [Drittanbieter](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/THIRD-PARTY-LICENSES.md) · [PocketBase](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/PocketBase-LICENSE.txt) · [Caddy](https://github.com/geisttechworks/ersatzteillager-releases/releases/download/v1.1.2/Caddy-LICENSE.txt)
